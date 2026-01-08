@@ -1,0 +1,11 @@
+[Unit]
+Description=Adaptive UX System for Linux
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/%u/adaptive-ux-linux/daemon/main.py
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
